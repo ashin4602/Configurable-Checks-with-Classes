@@ -1,0 +1,57 @@
+[
+  {
+    "timestamp": "2026-12-15T23:26:38",
+    "results": [
+      {
+        "name": "Disk space(C:\\)",
+        "status": "OK",
+        "detail": "39.8%free(378.868126 GB of 951.5 GB)"
+      },
+      {
+        "name": "Folder size (C:\\Users\\ashinsuresh/Downloads)",
+        "status": "FAIL",
+        "detail": "3.4GB, over maximum 2000 MB"
+      },
+      {
+        "name": "Folder size (C:\\Users\\ashinsuresh/Documents)",
+        "status": "FAIL",
+        "detail": "3.4GB, over maximum 2000 MB"
+      },
+      {
+        "name": "Folder size (C:\\Users\\ashinsuresh/Desktop)",
+        "status": "FAIL",
+        "detail": "238.3GB, over maximum 2000 MB"
+      },
+      {
+        "name": "Largest files(C:\\Users\\ashinsuresh/Downloads)",
+        "status": "WARN",
+        "detail": "top 5: 236.3MB libcef.dll; 141.3MB Antigravity-x64.exe; 129.3MB kdenlive-26.08.1.exe; 107.4MB AVM Spons 27.pdf; 88.3MB Workshop.zip"
+      },
+      {
+        "name": "Largest files(C:\\Users\\ashinsuresh/Documents)",
+        "status": "FAIL",
+        "detail": "top 5: 1.2GB art.rpa; 983.5MB images.rpa; 106.2MB audio.rpa; 103.0MB 260715171240.cli; 94.4MB 260719233413.cli"
+      },
+      {
+        "name": "Largest files(C:\\Users\\ashinsuresh/Desktop)",
+        "status": "FAIL",
+        "detail": "top 5: 3.5GB How.I.Met.Your.Mother.S06.720p.English.Moviesmod.zip; 3.5GB How.I.Met.Your.Mother.S07.720p.English.Moviesmod.zip; 3.5GB How.I.Met.Your.Mother.S05.720p.English.Moviesmod.zip; 3.5GB How.I.Met.Your.Mother.S08.720p.English.Moviesmod.zip; 3.5GB How.I.Met.Your.Mother.S09.720p.English.Moviesmod.zip"
+      },
+      {
+        "name": "File types (C:\\Users\\ashinsuresh/Downloads)",
+        "status": "OK",
+        "detail": "14425 files (:.h x3260, :.rst x2369, :.py x1787, :.cmake x1573, :.a x1215)"
+      },
+      {
+        "name": "File types (C:\\Users\\ashinsuresh/Documents)",
+        "status": "WARN",
+        "detail": "25728 files (:.pyc x6835, :.pyi x5969, :.py x5945, :(no extension) x1845, :.dat x1089)"
+      },
+      {
+        "name": "File types (C:\\Users\\ashinsuresh/Desktop)",
+        "status": "OK",
+        "detail": "5185 files (:.js x2208, :.ts x699, :.map x480, :.rar x253, :(no extension) x245)"
+      }
+    ]
+  }
+]

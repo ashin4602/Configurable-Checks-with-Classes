@@ -1,0 +1,21 @@
+{
+    "disk_path":"C:\\",
+    "warn_free_percent":20,
+    "min_free_percent":10,
+    "folders":[
+        "~/Downloads",
+        "~/Documents",
+        "~/Desktop"
+    ],
+    "warn_folder_mb":500,
+    "max_folder_mb":2000,
+    "large_file_mb":100,
+    "max_file_mb":1000,
+    "top_files":5,
+    "warn_file_count":20000,
+    "max_file_count":100000,
+    "backup_folders":[],
+    "backup_max_age_days":7,
+    "history_file":"history.json",
+    "history_limit":50
+}
